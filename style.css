@@ -1,0 +1,446 @@
+body {
+    background-color: #201313;
+}
+
+.navbar {
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 40px 60px;
+    background: #201313;
+    color: white;
+    size: 20px;
+    height: 40px;
+    font-size: 18px;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #201313;
+    z-index: 1000;
+}   
+
+.section {
+    font-family: Arial, Helvetica, sans-serif;
+    align-items: center;
+    display: flex;
+    gap: 32px;
+}
+
+#logo {
+    width: 9px;
+}
+
+#brandname {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #EAE6E4;
+    font-size: 19.85px;
+}
+
+#logo img {
+    width: 60px;
+}
+
+.nav-link {
+    display: flex;
+    list-style: none;
+    gap: none;
+    font-family: monospace;
+}
+
+.nav-link :hover {
+    color: #FFC726;
+    cursor: pointer;
+}
+
+#blog {
+    color: #FFC726;
+}
+
+#getstarted {
+    margin-left: 200px;
+}
+
+#getstarted {
+    background-color: red;
+    border: solid 20px red;
+    border-radius: 40px;
+    font-family: monospace;
+    padding: 1px 2px;
+    outline: 2px solid #d32f2f;
+    outline-offset: 3px;
+
+}
+
+#getstarted:hover {
+    cursor: pointer;
+}
+
+.total {
+    margin-left: 250px;
+}
+
+.Giant {
+    /* margin-left: 250px; */
+    color: white;
+    margin-top: 100px;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-size: 50px;
+}
+
+#par {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 29px;
+}
+
+#thing {
+    color: #f8db85;
+    text-decoration: underline;
+}
+
+#thing:hover {
+    color: #FFC726;
+    cursor: pointer;
+}
+
+hr {
+    
+        background-color:#1d1918;
+    width: 770px;
+    margin-right: 250px;
+}
+
+.classtopics {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: -10px -10px;
+    background: #201313;
+    color: white;
+    list-style: none;
+    gap: 20px;
+    size: 70px;
+    /* margin-left: 00px; */
+    margin-right: 360px;
+    text-align: center;
+}
+
+.classtopics :hover {
+    color: #c9bfa3;
+    border: #f8db85;
+    background-color: #fdf6e4;
+    border-radius: 30;
+    cursor: pointer;
+}
+
+#all {
+    border: solid 17px #FFC726;
+    border-radius: 40px;
+    font-family: monospace;
+    padding: 1px 2px;
+    outline: 2px solid #FFC726;
+    outline-offset: 3px;
+    background-color: #FFC726;
+    color: #201313;
+}
+
+#desgin {
+    border-radius: 40px;
+    outline: 1px solid #f9f7ee;
+    outline-offset: 3px;
+    font-family: monospace;
+    font-size: 20px;
+    padding: 3px 2px;
+}
+
+#dev {
+    border-radius: 40px;
+    outline: 1px solid #f9f7ee;
+    outline-offset: 3px;
+    font-family: monospace;
+    font-size: 20px;
+    padding: 3px 2px;
+}
+
+#product {
+    border-radius: 40px;
+    outline: 1px solid #f9f7ee;
+    outline-offset: 3px;
+    font-family: monospace;
+    font-size: 20px;
+    padding: 3px 2px;
+}
+
+#more {
+    text-decoration: dotted underline;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+#going {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 31.5px;
+    color: #EAE6E4;
+}
+
+#going:hover {
+    color: #FFC726;
+    cursor: pointer;
+}
+
+#intro {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 20.5px;
+    color: #EAE6E4;
+}
+
+#chad {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #FFC726;
+}
+
+#chad:hover {
+    color: #FFC726;
+    cursor: pointer;
+
+}
+
+#feb {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: white;
+}
+
+#news {
+    font-size: 15.84px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    color: #EAE6E4;
+}
+
+h2 {
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    color: white;
+}
+
+label {
+
+    font-family: monospace;
+    font-weight: 400;
+    font-size: 18px;
+    color: white;
+}
+
+#hr1 {
+    width: 570px;
+    margin-right: 950px;
+}
+
+#brown {
+    background-color: #2F1C1C;
+    /* width: auto;  */
+    width: fit-content;
+    /* Don't force a width */
+    padding: px 18px;
+    max-width: 77%;
+    height: 230px;
+}
+
+#sub {
+    background-color: red;
+    border: solid 20px red;
+    border-radius: 40px;
+    font-family: monospace;
+    /* padding: 1px 2px; */
+    outline: 2px solid #d32f2f;
+    outline-offset: 3px;
+    max-width: 80px;
+    margin-left: 600px;
+    margin-bottom: 500px;
+}
+
+#sub:hover {
+    cursor: pointer;
+}
+
+#feed {
+    list-style: none;
+    display: flex;
+    gap: 80px;
+    flex-direction: row;
+}
+
+#look {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #f9f7ee;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+#out {
+    color: #FFC726;
+    font-size: 18px;
+    font-weight: 700;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+#out:hover {
+    cursor: pointer;
+    text-decoration: dotted underline;
+}
+
+.giant {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 31.5px;
+    font-weight: 700;
+    color: #f9f7ee;
+}
+
+.ep:hover {
+    color: #FFC726;
+    cursor: pointer;
+}
+
+
+.semi {
+    color: #f9f7ee;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20.25px;
+    font-weight: 400;
+}
+
+.chad {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #f8db85;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.bir {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #f8db85;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.pytel:hover {
+    color: #FFC726;
+    cursor: pointer;
+}
+
+.bir:hover {
+    color: #FFC726;
+    cursor: pointer;
+}
+
+.febr {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #f9f7ee;
+}
+
+.cast {
+    font-size: 15.25px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fdf6e4;
+}
+.cast:hover{
+    color: #FFC726;
+    cursor: pointer;
+}
+.num {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+    flex-direction: row;
+    color: #fdf6e4;
+    margin-left: 200px
+    
+}
+
+#one{
+    color: #FFC726;
+    text-decoration: underline dotted;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22.5px;
+    font-weight: 400;
+}
+.two{
+    text-decoration: underline dotted;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22.5px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+.two:hover{
+    color: #FFC726;
+cursor: pointer;
+}
+#line{
+    width: 100%;
+    color: #201313;
+}
+
+#brandname1{
+    font-size: 48px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fdf6e4;
+}
+#logo1 img{
+    width:58px;
+    margin-left: 69px;
+}
+.list{
+    display:o;
+    list-style: none;
+    color: #f9f7ee;
+    margin-left: 700px;
+    gap: px;
+    text-decoration: underline dotted;
+    margin: 0;
+}
+
+.list:hover{
+    cursor:pointer;
+    color: #FFC726;
+}
+.year{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: aliceblue;
+    margin-left: 45px;
+}
+#uk{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: aliceblue;
+    margin-left: 750px;
+    margin-bottom: 360px;
+}
+.Abiola{
+    color: #FFC726;
+    font-size: 30;
+}
